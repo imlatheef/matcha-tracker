@@ -1,0 +1,196 @@
+.inventory-tracker h2 {
+  color: #2d5016;
+  margin-bottom: 2rem;
+}
+
+.inventory-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.inventory-item {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #2d5016;
+}
+
+.item-header h3 {
+  margin: 0;
+  color: #2d5016;
+}
+
+.item-header .vendor {
+  margin: 0.3rem 0 0 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.status-badge-inv {
+  padding: 0.4rem 0.8rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  background-color: #e8f5e9;
+  color: #388e3c;
+}
+
+.inventory-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background: #f9f9f9;
+  border-radius: 4px;
+}
+
+.detail-row span:first-child {
+  font-weight: 500;
+  color: #666;
+}
+
+.detail-row span:last-child {
+  color: #333;
+}
+
+.progress-section {
+  margin-bottom: 1.5rem;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.remaining-text {
+  font-weight: 500;
+  color: #333;
+}
+
+.percentage {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 24px;
+  background: #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.3s ease, background-color 0.3s ease;
+  border-radius: 12px;
+}
+
+.inventory-actions {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.quick-consume,
+.set-remaining {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.quick-consume label,
+.set-remaining label {
+  font-weight: 500;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.quick-consume {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.quick-consume label {
+  white-space: nowrap;
+}
+
+.quick-consume input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.quick-consume input:focus {
+  outline: none;
+  border-color: #2d5016;
+}
+
+.set-remaining input {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.set-remaining input:focus {
+  outline: none;
+  border-color: #2d5016;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.empty-state p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .inventory-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-consume {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .quick-consume label {
+    white-space: normal;
+  }
+
+  .inventory-details {
+    grid-template-columns: 1fr;
+  }
+}
